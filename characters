@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白檀 | キャラクター紹介</title>
+<style>
+  :root{--main:#7b5ea7;--gold:#b8a9d9;--sub:#faf7fd;--accent:#e9b949;--ink:#46355e}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>白檀</h1>
+    <p class="catch">紫髪に白と紫の衣装</p>
+    <p class="line">「セリフはこれから決めるね」</p>
+    <dl>
+      <dt>名前</dt><dd>これから決める（仮の呼び名です）</dd>
+      <dt>見た目</dt><dd>紫髪、白と紫の衣装、数珠のような飾り</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>これから決める</dd>
+      <dt>話し方</dt><dd>これから決める</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#b8a9d9"><b>メイン</b>紫</div>
+      <div class="swatch" style="background:#faf7fd"><b>サブ</b>白</div>
+      <div class="swatch" style="background:#e9b94922"><b>差し色</b>金を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アーベル | キャラクター紹介</title>
+<style>
+  :root{--main:#d95d39;--gold:#f2a03d;--sub:#fff6ec;--accent:#3a7ca5;--ink:#5c3320}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>アーベル</h1>
+    <p class="catch">オレンジ髪に赤いシャツ、元気いっぱい</p>
+    <p class="line">「セリフはこれから決めるね」</p>
+    <dl>
+      <dt>名前</dt><dd>これから決める（仮の呼び名です）</dd>
+      <dt>見た目</dt><dd>オレンジ髪、赤いシャツ、茶色のパンツ</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>これから決める</dd>
+      <dt>話し方</dt><dd>これから決める</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#f2a03d"><b>メイン</b>赤とオレンジ</div>
+      <div class="swatch" style="background:#fff6ec"><b>サブ</b>生成り</div>
+      <div class="swatch" style="background:#3a7ca522"><b>差し色</b>青を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ハリエット | キャラクター紹介</title>
+<style>
+  :root{--main:#c94f6d;--gold:#f4b8c1;--sub:#fff7f8;--accent:#3f9d63;--ink:#5e2b38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>ハリエット</h1>
+    <p class="catch">ピンク髪に赤と白のドレスのエルフ</p>
+    <p class="line">「セリフはこれから決めるね」</p>
+    <dl>
+      <dt>名前</dt><dd>ハリエット</dd>
+      <dt>見た目</dt><dd>ピンク髪、エルフ耳、赤と白のドレス、コルセット</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>これから決める</dd>
+      <dt>話し方</dt><dd>これから決める</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#f4b8c1"><b>メイン</b>ピンクと赤</div>
+      <div class="swatch" style="background:#fff7f8"><b>サブ</b>白</div>
+      <div class="swatch" style="background:#3f9d6322"><b>差し色</b>緑を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ナジャ | キャラクター紹介</title>
+<style>
+  :root{--main:#2f4b7c;--gold:#5b8dd9;--sub:#f4f7fb;--accent:#e4572e;--ink:#22344d}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>ナジャ</h1>
+    <p class="catch">黒髪ポニーテールに青い服</p>
+    <p class="line">「セリフはこれから決めるね」</p>
+    <dl>
+      <dt>名前</dt><dd>これから決める（仮の呼び名です）</dd>
+      <dt>見た目</dt><dd>黒髪ポニーテール、青いトップス</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>これから決める</dd>
+      <dt>話し方</dt><dd>これから決める</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#5b8dd9"><b>メイン</b>青と黒髪</div>
+      <div class="swatch" style="background:#f4f7fb"><b>サブ</b>白</div>
+      <div class="swatch" style="background:#e4572e22"><b>差し色</b>赤系を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>シルフィス | キャラクター紹介</title>
+<style>
+  :root{--main:#3d3d4d;--gold:#e8e4da;--sub:#f7f4ee;--accent:#7fb069;--ink:#2e2e3a}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>シルフィス</h1>
+    <p class="catch">白髪に黒い衣装のエルフ</p>
+    <p class="line">「セリフはこれから決めるね」</p>
+    <dl>
+      <dt>名前</dt><dd>これから決める（仮の呼び名です）</dd>
+      <dt>見た目</dt><dd>白髪、エルフ耳、黒い衣装とニーハイ</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>これから決める</dd>
+      <dt>話し方</dt><dd>これから決める</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#e8e4da"><b>メイン</b>黒と白髪</div>
+      <div class="swatch" style="background:#f7f4ee"><b>サブ</b>生成り</div>
+      <div class="swatch" style="background:#7fb06922"><b>差し色</b>緑を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>マハ | キャラクター紹介</title>
+<style>
+  :root{--main:#6b7280;--gold:#d9d9d9;--sub:#f7f7f5;--accent:#3f9d63;--ink:#3a3f47}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>マハ</h1>
+    <p class="catch">白髪にグレーのパーカーのエルフ</p>
+    <p class="line">「セリフはこれから決めるね」</p>
+    <dl>
+      <dt>名前</dt><dd>これから決める（仮の呼び名です）</dd>
+      <dt>見た目</dt><dd>白髪、エルフ耳、グレーのフード付きトップス</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>これから決める</dd>
+      <dt>話し方</dt><dd>これから決める</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#d9d9d9"><b>メイン</b>グレーと白髪</div>
+      <div class="swatch" style="background:#f7f7f5"><b>サブ</b>生成り</div>
+      <div class="swatch" style="background:#3f9d6322"><b>差し色</b>緑を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>キャラクター紹介</title>
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#fff7e8;color:#4a3421}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid #efd9ae;border-radius:24px;padding:28px 24px}
+  h1{font-size:32px;margin:0 0 16px}
+  ul{line-height:2;padding-left:20px}
+  a{color:#b7793c;font-weight:700}
+  .note{font-size:13px;color:#8a6a4a;line-height:1.7}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <h1>キャラクター紹介</h1>
+    <ul>
+      <li><a href="mizuiro.html">ソフィア</a> — 水色ロングヘアに水色のドレス</li>
+      <li><a href="ponytail.html">ナジャ</a> — 黒髪ポニーテールに青い服</li>
+      <li><a href="shirogami-elf-girl.html">シルフィス</a> — 白髪に黒い衣装のエルフ</li>
+      <li><a href="orange.html">アーベル</a> — オレンジ髪に赤いシャツ、元気いっぱい</li>
+      <li><a href="murasaki.html">白檀</a> — 紫髪に白と紫の衣装</li>
+      <li><a href="pink-elf.html">ハリエット</a> — ピンク髪に赤と白のドレスのエルフ</li>
+      <li><a href="kurogami-man.html">アキ</a> — 黒髪に濃紺のコート、剣を携えた男性</li>
+      <li><a href="mabel.html">メイベル</a> — 金髪ボブに緑の瞳、元気なボクっ子</li>
+      <li><a href="shirogami-elf-man.html">マハ</a> — 白髪にグレーのパーカーのエルフ</li>
+      <li><a href="midori.html">ユシロ</a> — 茶髪に緑の和風衣装</li>
+    </ul>
+    <p class="note">これは下書きです。名前や紹介文は、あとから自由に変えられます。</p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アキ | キャラクター紹介</title>
+<style>
+  :root{--main:#2e3a5c;--gold:#5b6b8c;--sub:#f4f6fa;--accent:#b7793c;--ink:#232c44}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>アキ</h1>
+    <p class="catch">黒髪に濃紺のコート、剣を携えた男性</p>
+    <p class="line">「セリフはこれから決めるね」</p>
+    <dl>
+      <dt>名前</dt><dd>これから決める（仮の呼び名です）</dd>
+      <dt>見た目</dt><dd>黒髪、濃紺のロングコート、剣</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>これから決める</dd>
+      <dt>話し方</dt><dd>これから決める</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#5b6b8c"><b>メイン</b>濃紺</div>
+      <div class="swatch" style="background:#f4f6fa"><b>サブ</b>白</div>
+      <div class="swatch" style="background:#b7793c22"><b>差し色</b>茶・金を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メイベル | キャラクター紹介</title>
+<style>
+  :root{--main:#b7793c;--gold:#e9b949;--sub:#fff7e8;--accent:#3f9d63;--ink:#4a3421}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>メイベル</h1>
+    <p class="catch">金髪ボブに緑の瞳、元気なボクっ子</p>
+    <p class="line">「今日はゆっくりする日だね」</p>
+    <dl>
+      <dt>名前</dt><dd>メイベル</dd>
+      <dt>見た目</dt><dd>金髪ボブ、緑の瞳、茶色の衣装とバッグ</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>ボク</dd>
+      <dt>話し方</dt><dd>「〇〇だね」のような語尾</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#e9b949"><b>メイン</b>金髪の金、服の茶</div>
+      <div class="swatch" style="background:#fff7e8"><b>サブ</b>生成り</div>
+      <div class="swatch" style="background:#3f9d6322"><b>差し色</b>瞳と小物の緑を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ユシロ | キャラクター紹介</title>
+<style>
+  :root{--main:#4a7c59;--gold:#a8c3a0;--sub:#f6faf4;--accent:#c94f6d;--ink:#2f4a38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>ユシロ</h1>
+    <p class="catch">茶髪に緑の和風衣装</p>
+    <p class="line">「セリフはこれから決めるね」</p>
+    <dl>
+      <dt>名前</dt><dd>これから決める（仮の呼び名です）</dd>
+      <dt>見た目</dt><dd>茶髪、緑の和風衣装、緑のブーツ</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>これから決める</dd>
+      <dt>話し方</dt><dd>これから決める</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#a8c3a0"><b>メイン</b>緑</div>
+      <div class="swatch" style="background:#f6faf4"><b>サブ</b>生成り</div>
+      <div class="swatch" style="background:#c94f6d22"><b>差し色</b>赤系を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ソフィア | キャラクター紹介</title>
+<style>
+  :root{--main:#3a7ca5;--gold:#a8d8ea;--sub:#f2f9fc;--accent:#f6c453;--ink:#274b5c}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
+  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
+  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
+  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
+  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
+  dt{font-weight:700;color:var(--main)}
+  dd{margin:0}
+  h2{font-size:17px;margin:28px 0 12px}
+  .palette{display:flex;gap:10px;flex-wrap:wrap}
+  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
+  .swatch b{display:block;font-size:15px}
+  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
+  a{color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">キャラクター紹介</span>
+    <h1>ソフィア</h1>
+    <p class="catch">水色ロングヘアに水色のドレス</p>
+    <p class="line">「セリフはこれから決めるね」</p>
+    <dl>
+      <dt>名前</dt><dd>これから決める（仮の呼び名です）</dd>
+      <dt>見た目</dt><dd>水色のロングヘア、水色のドレス</dd>
+      <dt>性格</dt><dd>これから書く</dd>
+      <dt>一人称</dt><dd>これから決める</dd>
+      <dt>話し方</dt><dd>これから決める</dd>
+    </dl>
+    <h2>色の配分メモ</h2>
+    <div class="palette">
+      <div class="swatch" style="background:#a8d8ea"><b>メイン</b>水色</div>
+      <div class="swatch" style="background:#f2f9fc"><b>サブ</b>白</div>
+      <div class="swatch" style="background:#f6c45322"><b>差し色</b>黄色を少し</div>
+    </div>
+    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
+    <p><a href="index.html">← みんなのページへ戻る</a></p>
+  </section>
+</main>
+</body>
+</html>
