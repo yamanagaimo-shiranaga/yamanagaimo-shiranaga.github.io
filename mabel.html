@@ -1,53 +1,18 @@
-<!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>メイベル | キャラクター紹介</title>
-<style>
-  :root{--main:#b7793c;--gold:#e9b949;--sub:#fff7e8;--accent:#3f9d63;--ink:#4a3421}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--sub);color:var(--ink)}
-  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
-  .card{background:#fffdf7;border:2px solid var(--gold);border-radius:24px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
-  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
-  h1{font-size:40px;margin:14px 0 4px;letter-spacing:.04em}
-  .catch{color:var(--main);font-weight:700;margin:0 0 20px}
-  .line{background:var(--sub);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;font-size:18px;line-height:1.7}
-  dl{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:24px 0;line-height:1.6}
-  dt{font-weight:700;color:var(--main)}
-  dd{margin:0}
-  h2{font-size:17px;margin:28px 0 12px}
-  .palette{display:flex;gap:10px;flex-wrap:wrap}
-  .swatch{flex:1;min-width:130px;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;border:1px solid rgba(0,0,0,.06)}
-  .swatch b{display:block;font-size:15px}
-  .note{font-size:13px;color:#8a7a6a;line-height:1.7;margin-top:22px}
-  a{color:var(--main)}
-</style>
-</head>
-<body>
-<main>
-  <section class="card">
-    <span class="badge">キャラクター紹介</span>
-    <h1>メイベル</h1>
-    <p class="catch">金髪ボブに緑の瞳、元気なボクっ子</p>
-    <p class="line">「今日はゆっくりする日だね」</p>
-    <dl>
-      <dt>名前</dt><dd>メイベル</dd>
-      <dt>見た目</dt><dd>金髪ボブ、緑の瞳、茶色の衣装とバッグ</dd>
-      <dt>性格</dt><dd>これから書く</dd>
-      <dt>一人称</dt><dd>ボク</dd>
-      <dt>話し方</dt><dd>「〇〇だね」のような語尾</dd>
-    </dl>
-    <h2>色の配分メモ</h2>
-    <div class="palette">
-      <div class="swatch" style="background:#e9b949"><b>メイン</b>金髪の金、服の茶</div>
-      <div class="swatch" style="background:#fff7e8"><b>サブ</b>生成り</div>
-      <div class="swatch" style="background:#3f9d6322"><b>差し色</b>瞳と小物の緑を少し</div>
-    </div>
-    <p class="note">これは下書きです。名前・セリフ・紹介文は、あとから自由に変えられます。</p>
-    <p><a href="index.html">← みんなのページへ戻る</a></p>
-  </section>
-</main>
-</body>
-</html>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>メイベル | キャラクター紹介</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;background:linear-gradient(180deg,#dff3ff,#fff7e8);color:#33415c}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 28px}header b{font-size:20px}nav a{margin-left:18px;color:#33415c;text-decoration:none;font-weight:700}
+.hero{max-width:980px;margin:0 auto;padding:48px 24px 24px}.hero small{font-weight:700;color:#3a7ca5}.hero h1{font-size:44px;margin:10px 0}.hero p{line-height:1.8}
+.btn{display:inline-block;background:#22344d;color:#fff;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700}
+.cards{max-width:980px;margin:0 auto;padding:24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.card{background:#fffdf7;border-radius:22px;padding:22px;box-shadow:0 10px 26px rgba(51,65,92,.10)}
+.face{height:120px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:800;color:#33415c}
+.card h2{margin:14px 0 2px;font-size:22px}.role{color:#3a7ca5;font-weight:700;margin:0 0 10px}.line{line-height:1.7}
+.card a{font-weight:800;text-decoration:none}
+.profile{max-width:980px;margin:0 auto;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:700px){.profile{grid-template-columns:1fr}.hero h1{font-size:34px}}
+.art{min-height:380px;border-radius:28px;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:800;color:#33415c}
+.bubble{background:#fff;border-radius:18px;padding:18px;line-height:1.8;box-shadow:0 8px 22px rgba(51,65,92,.08)}
+footer{text-align:center;padding:28px;color:#7a8799;font-size:13px}</style></head><body>
+<header><b>yamanagaimo</b><nav><a href="index.html">← みんなの紹介へ</a></nav></header>
+<main class="profile"><section><small>02 / 11</small><h1 style="font-size:44px;margin:8px 0">メイベル</h1><p class="role">狩人兼楽師</p><p style="line-height:1.9">何でもこなせる天才肌で、時々ナルシスト。アキと旅をしている。</p><div class="bubble"><b>いつものセリフ</b><br>「今日はゆっくりする日だね」</div></section>
+<section class="art" style="background:#e9b94966">メ</section></main>
+<footer>yamanagaimo ・ キャラクター紹介</footer></body></html>

@@ -1,37 +1,18 @@
-<!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>キャラクター紹介</title>
-<style>
-  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#fff7e8;color:#4a3421}
-  main{max-width:640px;margin:0 auto;padding:32px 20px 48px}
-  .card{background:#fffdf7;border:2px solid #efd9ae;border-radius:24px;padding:28px 24px}
-  h1{font-size:32px;margin:0 0 16px}
-  ul{line-height:2;padding-left:20px}
-  a{color:#b7793c;font-weight:700}
-  .note{font-size:13px;color:#8a6a4a;line-height:1.7}
-</style>
-</head>
-<body>
-<main>
-  <section class="card">
-    <h1>キャラクター紹介</h1>
-    <ul>
-      <li><a href="mizuiro.html">ソフィア</a> — 水色ロングヘアに水色のドレス</li>
-      <li><a href="ponytail.html">ナジャ</a> — 銀髪ポニーテールに青い服</li>
-      <li><a href="shirogami-elf-girl.html">シルフィス</a> — 白髪に黒い衣装のエルフ</li>
-      <li><a href="orange.html">アーベル</a> — オレンジ髪に赤いシャツ、元気いっぱい</li>
-      <li><a href="murasaki.html">白檀</a> — 紫髪に白と紫の衣装</li>
-      <li><a href="pink-elf.html">ハリエット</a> — ピンク髪に赤と白のドレスのエルフ</li>
-      <li><a href="kurogami-man.html">アキ</a> — 黒髪に濃紺のコート、剣を携えた男性</li>
-      <li><a href="mabel.html">メイベル</a> — 金髪ボブに緑の瞳、元気なボクっ子</li>
-      <li><a href="shirogami-elf-man.html">マハ</a> — 白髪にグレーのパーカーのエルフ</li>
-      <li><a href="midori.html">ユシロ</a> — 茶髪に緑の和風衣装</li>
-    </ul>
-    <p class="note">これは下書きです。名前や紹介文は、あとから自由に変えられます。</p>
-  </section>
-</main>
-</body>
-</html>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>キャラクター紹介</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;background:linear-gradient(180deg,#dff3ff,#fff7e8);color:#33415c}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 28px}header b{font-size:20px}nav a{margin-left:18px;color:#33415c;text-decoration:none;font-weight:700}
+.hero{max-width:980px;margin:0 auto;padding:48px 24px 24px}.hero small{font-weight:700;color:#3a7ca5}.hero h1{font-size:44px;margin:10px 0}.hero p{line-height:1.8}
+.btn{display:inline-block;background:#22344d;color:#fff;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700}
+.cards{max-width:980px;margin:0 auto;padding:24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.card{background:#fffdf7;border-radius:22px;padding:22px;box-shadow:0 10px 26px rgba(51,65,92,.10)}
+.face{height:120px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:800;color:#33415c}
+.card h2{margin:14px 0 2px;font-size:22px}.role{color:#3a7ca5;font-weight:700;margin:0 0 10px}.line{line-height:1.7}
+.card a{font-weight:800;text-decoration:none}
+.profile{max-width:980px;margin:0 auto;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:700px){.profile{grid-template-columns:1fr}.hero h1{font-size:34px}}
+.art{min-height:380px;border-radius:28px;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:800;color:#33415c}
+.bubble{background:#fff;border-radius:18px;padding:18px;line-height:1.8;box-shadow:0 8px 22px rgba(51,65,92,.08)}
+footer{text-align:center;padding:28px;color:#7a8799;font-size:13px}</style></head><body>
+<header><b>yamanagaimo</b><nav><a href="index.html">トップ</a><a href="#characters">キャラクター</a><a href="https://yamanagaino.tumblr.com/">Tumblr</a></nav></header>
+<section class="hero"><small>空のむこうから、こんにちは。</small><h1>小さな仲間たちに、会いにいこう。</h1><p>剣士に楽師、エルフに魔族、王子まで。好きなことも、口ぐせも、それぞれの毎日を紹介します。</p><a class="btn" href="#characters">キャラクター紹介を見る</a></section>
+<main class="cards" id="characters"><section class="card"><div class="face" style="background:#5b6b8c55">ア</div><h2>アキ</h2><p class="role">人間の剣士</p><p class="line">「セリフはこれから決めるね」</p><a href="aki.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#e9b94955">メ</div><h2>メイベル</h2><p class="role">狩人兼楽師</p><p class="line">「セリフはこれから決めるね」</p><a href="mabel.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#f4b8c155">ハ</div><h2>ハリエット</h2><p class="role">夢見がちなエルフ</p><p class="line">「セリフはこれから決めるね」</p><a href="harriet.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#d9d9d955">マ</div><h2>マハ</h2><p class="role">エルフの薬師</p><p class="line">「セリフはこれから決めるね」</p><a href="maha.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#5b8dd955">ナ</div><h2>ナジャ</h2><p class="role">古代エルフのギャル</p><p class="line">「セリフはこれから決めるね」</p><a href="naja.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#f2a03d55">ア</div><h2>アーベル</h2><p class="role">魔族の青年</p><p class="line">「セリフはこれから決めるね」</p><a href="arbel.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#a8d8ea55">ソ</div><h2>ソフィア</h2><p class="role">水色の少女</p><p class="line">「セリフはこれから決めるね」</p><a href="sofia.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#7fb06955">ル</div><h2>ルイ</h2><p class="role">無口な暗殺者</p><p class="line">「セリフはこれから決めるね」</p><a href="rui.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#a8c3a055">ユ</div><h2>ユシロ</h2><p class="role">自称超能力者</p><p class="line">「セリフはこれから決めるね」</p><a href="yushiro.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#b8a9d955">白</div><h2>白檀</h2><p class="role">陰陽師っぽい男</p><p class="line">「セリフはこれから決めるね」</p><a href="byakudan.html">プロフィールを見る →</a></section><section class="card"><div class="face" style="background:#e8e4da55">シ</div><h2>シルフィス</h2><p class="role">末端の王子</p><p class="line">「セリフはこれから決めるね」</p><a href="silfis.html">プロフィールを見る →</a></section></main>
+<footer>yamanagaimo ・ キャラクター紹介</footer></body></html>
